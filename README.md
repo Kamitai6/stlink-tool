@@ -1,4 +1,5 @@
 # stlink-tool
+_This fork is for building on Windows x64. It no longer compiles on linux._
 
 libusb tool for flashing chinese ST-Link dongles. Please note that similarly to ST's updater, the uploaded firmware won't replace the bootloader (meaning that you should be able to reflash the original afterwards using [ST's firmware update utility](http://www.st.com/en/development-tools/stsw-link007.html)).
 
@@ -36,3 +37,9 @@ ST's firmware upload protocol is USB's DFU protocol with some twists. Every DFU 
 Some documentation :
  * http://www.st.com/content/ccc/resource/technical/document/application_note/6a/17/92/02/58/98/45/0c/CD00264379.pdf/files/CD00264379.pdf/jcr:content/translations/en.CD00264379.pdf
  * http://www.usb.org/developers/docs/devclass_docs/DFU_1.1.pdf
+
+# 開発環境
+[ちょっと前のバージョンのWindowsバージョン](https://github.com/sakana280/stlink-tool)も参考にした。
+```
+pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-libusb make pkg-config
+```
